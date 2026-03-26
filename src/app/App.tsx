@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import dashboardImg from 'figma:asset/fdb426ca270fa3814e8aa3f7bf86a794a58853bb.png';
-import itDeptGroupImg from 'figma:asset/1c2e4d9924b502607e705f13ad5288586a79e301.png';
-import marketingDeptGroupImg from 'figma:asset/2a9f30d5dc09d71374c05e5df636a6b1fb828df0.png';
-import usersListImg from 'figma:asset/c33bd2a1eea4c13656b07f6f4630fd551096de16.png';
+import dashboardImg from '../assets/fdb426ca270fa3814e8aa3f7bf86a794a58853bb.png';
+import itDeptGroupImg from '../assets/1c2e4d9924b502607e705f13ad5288586a79e301.png';
+import marketingDeptGroupImg from '../assets/2a9f30d5dc09d71374c05e5df636a6b1fb828df0.png';
+import usersListImg from '../assets/c33bd2a1eea4c13656b07f6f4630fd551096de16.png';
 
 export default function App() {
   const [activeStep, setActiveStep] = useState<number | null>(null);
