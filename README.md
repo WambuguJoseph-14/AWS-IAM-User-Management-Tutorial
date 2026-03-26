@@ -1,7 +1,7 @@
 
   # AWS IAM User Management Tutorial
 
-  This is a code bundle for AWS IAM User Management Tutorial. The original project is available at https://www.figma.com/design/KxZeU4oWK3qZLvmkHecvOn/AWS-IAM-User-Management-Tutorial.
+  This is a code bundle for AWS IAM User Management Tutorial. The original project is available at https://aws-iam-user-mangement-tutorial.netlify.app/
 
   ## Running the code
 
